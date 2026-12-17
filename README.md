@@ -1,4 +1,7 @@
 # Bahamut Lagoon
+
+French translation of Bahamut Lagoon. Project page: https://lab.ringum.net/projects/bahamut-lagoon/
+
 ## Requirements
 [uv](https://docs.astral.sh/uv/); `uv sync` installs Python and the locked dependencies.
 
